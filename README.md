@@ -1,5 +1,7 @@
 # Erdős Problem 982 for points near a circle (Lean 4)
 
+[![Lean build and axiom audit](https://github.com/Paulee314/erdos982-lean/actions/workflows/lean.yml/badge.svg)](https://github.com/Paulee314/erdos982-lean/actions/workflows/lean.yml)
+
 [Erdős Problem 982](https://www.erdosproblems.com/982) asks whether every convex polygon with n
 vertices has a vertex with at least ⌊n/2⌋ distinct distances to the other vertices. The problem is
 open.
